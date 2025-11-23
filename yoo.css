@@ -1,0 +1,141 @@
+/* Simple and clean human-written CSS for your portfolio */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f3f4f6;
+  color: #222;
+}
+
+/* Navigation */
+nav#start {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+}
+
+nav#start h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+nav#start a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Sections */
+section {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-top: 0;
+  font-size: 22px;
+  border-left: 4px solid #007bff;
+  padding-left: 10px;
+}
+
+/* About */
+#mypic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 10px auto;
+}
+
+#int {
+  text-align: center;
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+/* Skills */
+#t {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#t th, #t td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+#t th {
+  background: #eaeaea;
+}
+
+/* Projects */
+#projects img {
+  width: 100%;
+  max-width: 250px;
+  display: block;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+#p {
+  font-size: 15px;
+  color: #444;
+}
+
+/* Contact */
+#ta {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tb {
+  padding: 8px;
+}
+
+input[type="text"], textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+#submit {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+#submit:hover {
+  background: #0066d3;
+}
+
+#dextop {
+  display: inline-block;
+  margin-left: 10px;
+  color: #007bff;
+  text-decoration: none;
+}
